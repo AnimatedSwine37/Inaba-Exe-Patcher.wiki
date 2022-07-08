@@ -1,6 +1,10 @@
 # Replacements
 Similar to regular `.patch` files, replacements allow you to replace things in the exe such as text, however replacements have an easier to use syntax and support advanced features such as signature scanning.
 
+## Example
+If you just want to look at a heavily commented example check out [Replacement Example.expatch](https://github.com/TekkaGB/Inaba-Exe-Patcher/blob/master/Replacement%20Example.expatch).
+
+
 ## Specification
 Below is a specification for the format used by expatch replacements, any heading suffixed with an * is mandatory for the replacements to work, everything else is optional.
 
