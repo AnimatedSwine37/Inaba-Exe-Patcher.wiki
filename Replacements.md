@@ -18,6 +18,9 @@ Signature scanning works the same way that it does for [[Function Hooks]] where 
 
 This is useful if you're changing something that may slightly change between versions of the game or if you're doing very small code changes (such as removing a single instruction). For most code changes, however, it is recommended that you use [[Function Hooks]] as they are more suited to it. For information about creating patterns please check Reloaded's [signature scanning cheat sheet](https://reloaded-project.github.io/Reloaded-II/CheatSheet/SignatureScanning/).
 
+### Replacing The Stuff*
+To define what you want to set the found memory to you use `replacement = "The new stuff"`. Here if you are setting it to a string you'll need to surround it with `"` however, you can also set it to any other [[Value Type|Value Types]] (strings will be the most useful).
+
 ### Pad Null
 When replacing strings by default if the replacement is shorter than the original any extra characters are set to null characters (c style string terminators) however, sometimes this is not desirable. You can disable this by using `padNull = false` (you could also explicitly enable it although it is always on by default). 
 
