@@ -1,6 +1,9 @@
 # Function Hooks
 Function hooks allow you to hook into the game's existing code and either replace or add onto it using assembly instructions.
 
+## Example
+If you just want to look at a heavily commented example check out [Function Hooks Example.expatch](https://github.com/TekkaGB/Inaba-Exe-Patcher/blob/master/Function%20Hooks%20Example.expatch).
+
 ## Specification
 Below is a specification for the format used by expatch function hooks, any heading suffixed with an * is mandatory for the patches to work, everything else is optional.
 
