@@ -2,10 +2,12 @@
 Similar to regular `.patch` files, replacements allow you to replace things in the exe such as text, however replacements have an easier to use syntax and support advanced features such as signature scanning.
 
 ## Specification
-### Declaring A Replacement
+Below is a specification for the format used by expatch replacements, any heading suffixed with an * is mandatory for the replacements to work, everything else is optional.
+
+### Declaring A Replacement*
 To start a function hook put a `[replacement]` tag in your expatch, optionally you can also name your replacements (this is recommended as the names are used in logging) by putting it inside of the tag such as `[replacement My Replacement]`. Everything below this replacement tag up until another replacement or patch tag will be considered part of the same replacement.
 
-### Locating The Stuff
+### Locating The Stuff*
 There are two ways that replacements can find what you want to replace, either using a simple search or [signature scanning](https://reloaded-project.github.io/Reloaded-II/CheatSheet/SignatureScanning/).
 
 #### Simple Search
@@ -13,7 +15,6 @@ A simple search takes a value such as a string and searches for the first exact 
 
 #### Signature Scan
 Signature scanning works the same way that it does for [[Function Hooks]] where a certain code signature is used to find the address to replace at. To use it add `pattern = 68 ?? 6C 6C 6F`, note that spacing between characters is not required (but it looks nice), and wildcards are done using ?? as described in the [cheat sheet](https://reloaded-project.github.io/Reloaded-II/CheatSheet/SignatureScanning/). 
-
 
 This is useful if you're changing something that may slightly change between versions of the game or if you're doing very small code changes (such as removing a single instruction). For most code changes, however, it is recommended that you use [[Function Hooks]] as they are more suited to it. For information about creating patterns please check Reloaded's [signature scanning cheat sheet](https://reloaded-project.github.io/Reloaded-II/CheatSheet/SignatureScanning/).
 
