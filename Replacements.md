@@ -1,4 +1,3 @@
-# Replacements
 Similar to regular `.patch` files, replacements allow you to replace things in the exe such as text, however replacements have an easier to use syntax and support advanced features such as signature scanning.
 
 ## Example
