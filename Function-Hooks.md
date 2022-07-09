@@ -36,7 +36,7 @@ Sometimes you need a small bit of memory where you can store information that ne
 Variables are always global to an expatch and as such can be defined wherever you like, a nice place may be at the top of your file however, you can also define them inside of patches or replacements (they won't be local to those though).
 
 
-To define a variable use `var variableName(size) = defaultValue`. Here `size` is the number of bytes you want to allocate (you can exclude it and it will default to 4) and `defaultValue` is the value to start the variable at, this can be any valid value type such as a string, int or float (for more information on types check out [[Value Types]]). Setting a default value is technically optional however, it is highly recommended that you do as there is no guarantee as to the value of your memory unless you do so.
+To define a variable use `var variableName(size) = defaultValue`. Here `size` is the number of bytes you want to allocate (you can exclude it and it will default to 4 or the length of the string for strings) and `defaultValue` is the value to start the variable at, this can be any valid value type such as a string, int or float (for more information on types check out [[Value Types]]). Setting a default value is technically optional however, it is highly recommended that you do as there is no guarantee as to the value of your memory unless you do so.
 
 #### Using Variables
 Using variables is as simple as putting `{variableName}` anywhere inside of your expatch file. Internally this tag will be replaced with the address of the assigned memory so it can really be used anywhere (even in replacements!).
