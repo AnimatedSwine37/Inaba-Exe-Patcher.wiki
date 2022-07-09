@@ -1,4 +1,3 @@
-# Function Hooks
 Function hooks allow you to hook into the game's existing code and either replace or add onto it using assembly instructions.
 
 ## Example
