@@ -1,4 +1,3 @@
-# Ex Patches
 Ex patches are plaintext files with the .expatch extension that can be used to easily create cheat engine style assembly hooks and text replacement.
 They support [signature scanning](https://reloaded-project.github.io/Reloaded-II/CheatSheet/SignatureScanning/) for both hooks and replacements, making them very useful for actively developed games.
 
