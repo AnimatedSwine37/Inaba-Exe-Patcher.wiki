@@ -1,6 +1,8 @@
 # Value Types
 There are a number of different types of values you can use in ex patches, below is a list of them.
 
+For integral values you can prefix them with `0x` to use hexadecimal representation or `0b` for binary representation such as `0x23A` or `0b10010110`.
+
 - Int - any whole number with no suffix - `123`
 - Unsigned Int - any whole number suffixed with u - `123u`
 - Short - any whole number suffixed with s - `123s`
