@@ -60,7 +60,16 @@ and then use that value in the assembly code `mov dword edx, [{timePtr} + 106]` 
 Included with expatches are a few macros that make writing assembly code a bit easier. These are used in a similar manner to constants and variables where you surround the function name in curly braces such as `{pushCaller}`. 
 - `{pushCaller}` pushes eax, ecx, edx in that order
 - `{popCaller}` pops edx, ecx, eax in that order
-- `{pushXmm}` pushes xmm0 to xmm7 to the stack (restore them using popXmm)
-- `{popXmm}` pops xmm7 to xmm0 back from the stack (use after pushing them with pushXmm)
+- `{pushXmm}` pushes xmm0 to xmm7 (0-15 for 64 bit) to the stack (restore them using popXmm)
+- `{popXmm}` pops xmm7 to xmm0 (15-0 for 64 bit) back from the stack (use after pushing them with pushXmm)
 - `{pushXmm2}` pushes a specfic xmm register to the stack (in this case xmm2)
 - `{popXmm2}` pops a specific xmm register back from the stack (in this case xmm2)
+- `{patchAddress}` the address of the start of the current patch including any offset (`{replacementAddress}` and this are interchangeable)
+- `{replacementAddress}` the address of the start of the current replacement including any offset (`{patchAddress}` and this are interchangeable)
+- `{jump address}` assembles an absolute jump to the specified address 
+   - Can use hex with `0x` prefix, or decimal as well as addition or subtraction 
+   - Can use `{jmp address}` instead of `{jump address}` (does the same thing, just a different way to type it)
+   - e.g. `{jump {patchAddress + 20}}`
+- `{call address}` assembles an absolute call to the specified address
+   - Can use hex with `0x` prefix, or decimal as well as addition or subtraction 
+   - e.g. `{call {patchAddress - 0x69}}`
